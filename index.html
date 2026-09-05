@@ -4,14 +4,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="SOQT Labs builds software products with precision and care." />
-  <title>SOQT Labs</title>
+  <meta name="description"
+    content="Soqt Labs builds software products that meaningfully improve the lives of our customers." />
+  <title>Soqt Labs</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
-    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 
@@ -20,75 +19,84 @@
 
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="wordmark" href="#top">SOQT Labs</a>
+      <a class="wordmark" href="#top">Soqt Labs</a>
       <nav class="site-nav" aria-label="Primary">
         <a href="#products">Products</a>
         <a href="#approach">Approach</a>
+        <a href="#contact" class="btn btn-secondary">Get in touch</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section id="top" class="hero" aria-labelledby="hero-brand">
-      <div class="hero-atmosphere" aria-hidden="true">
-        <div class="hero-mark"></div>
-      </div>
+    <section id="top" class="hero" aria-labelledby="hero-headline">
+      <div class="hero-atmosphere" aria-hidden="true"></div>
       <div class="shell hero-content">
-        <p id="hero-brand" class="hero-brand">SOQT Labs</p>
-        <h1 class="hero-headline">Software products, built with precision.</h1>
+        <p class="kicker">Soqt Labs</p>
+        <h1 id="hero-headline" class="hero-headline">Software that quietly makes life better.</h1>
         <p class="hero-support">
-          We design and ship focused tools for people who care how software
-          feels to use.
+          Our mission is to build products that meaningfully improve the lives of our customers. We focus on
+          building software products that are thoughtfully crafted to solve real world problems.
         </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">See what we build</a>
+          <a href="#approach" class="btn btn-ghost">How we work</a>
+        </div>
       </div>
     </section>
 
     <section id="products" class="section products" aria-labelledby="products-heading">
-      <div class="section-pattern" aria-hidden="true"></div>
       <div class="shell">
-        <p class="section-label">Products</p>
+        <p class="kicker">Products</p>
         <h2 id="products-heading" class="section-title">What we build</h2>
         <p class="section-lead">
-          Focused tools, still taking shape. Talora is first—more will appear
-          here as they are ready to share.
+          Talora is first. More products are in the works — we'll share them here as they're ready.
         </p>
-        <ul class="product-list">
-          <li class="product-card">
+
+        <div class="product-card">
+          <div class="product-copy-col">
             <div class="product-card-top">
-              <p class="product-name">Talora</p>
-              <p class="product-status">In progress</p>
+              <span class="tag">In progress</span>
+              <span class="product-name">Talora</span>
             </div>
-            <h3 class="product-tagline">Slower on purpose.</h3>
-            <p class="product-copy">
-              A dating app for people who are tired of the swipe. One or two
-              considered introductions each evening—no feed, no games. Photos
-              sharpen as you talk, and every word stays human.
+            <h3 class="product-tagline">One or two matches.<br />Once a day.</h3>
+            <p class="product-body">
+              A dating app for people who are tired of the swipe. One or two considered introductions each
+              evening — no feed, no games. Photos sharpen as you talk, and every word stays human.
             </p>
-            <a class="product-link" href="https://trytalora.com/" rel="noopener noreferrer">
+            <a href="https://trytalora.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
               Visit trytalora.com
             </a>
-          </li>
-        </ul>
+          </div>
+          <div class="product-shots" role="group" aria-label="Talora app screenshots">
+            <img class="product-shot product-shot--left" src="assets/talora-1.png" alt="Talora app screenshot"
+              width="480" height="1044" loading="lazy" />
+            <img class="product-shot product-shot--center" src="assets/talora-2.png" alt="Talora app screenshot"
+              width="480" height="1044" loading="lazy" />
+            <img class="product-shot product-shot--right" src="assets/talora-3.png" alt="Talora app screenshot"
+              width="480" height="1044" loading="lazy" />
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="approach" class="section approach" aria-labelledby="approach-heading">
-      <div class="section-pattern section-pattern--hatch" aria-hidden="true"></div>
       <div class="shell">
-        <p class="section-label">Approach</p>
+        <p class="kicker">Approach</p>
         <h2 id="approach-heading" class="section-title">How we work</h2>
         <p class="approach-copy">
-          We treat every product as a craft object: clear purpose, measured
-          interfaces, and engineering that stays out of the way. Fewer features,
-          stronger defaults, and software that earns trust over time.
+          We start with a person and a problem worth solving, not a feature list. Every product we ship is small
+          enough to understand at a glance and considered enough to earn someone's trust over time. We'd rather
+          spend longer getting the fundamentals right than rush something people will only half-love.
         </p>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer id="contact" class="site-footer">
     <div class="shell footer-inner">
-      <p>SOQT Labs · 2026</p>
+      <p>Soqt Labs · 2026</p>
+      <a href="mailto:hello@soqtlabs.com">hello@soqtlabs.com</a>
     </div>
   </footer>
 </body>
