@@ -1,4 +1,4 @@
-# SOQT Labs
+# SOQT Labs Website
 
 Company site for SOQT Labs — a software products studio.
 
